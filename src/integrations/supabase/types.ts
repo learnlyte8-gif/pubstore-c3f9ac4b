@@ -8505,6 +8505,7 @@ export type Database = {
         }
       }
       reward_ad_view: { Args: { _campaign_id: string }; Returns: Json }
+      ride_rating_is_public: { Args: { _ride_id: string }; Returns: boolean }
       search_products: {
         Args: { result_limit?: number; search_query: string }
         Returns: {
